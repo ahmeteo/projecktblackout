@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a1017">
+<title>Project Blackout - Gizlilik Politikası</title>
+<style>
+:root{--bg:#071018;--panel:#0d1822;--text:#edf3f7;--muted:#aab8c3;--accent:#ff7a1a;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -10%,rgba(255,122,26,.16),transparent 32rem),linear-gradient(#071018,#050a0f);color:var(--text);font-family:Segoe UI,Arial,sans-serif;line-height:1.7}
+.wrap{width:min(calc(100% - 28px),920px);margin:auto;padding:36px 0 64px}
+header,section,details{border:1px solid var(--line);border-radius:18px;background:rgba(13,24,34,.94);box-shadow:0 14px 40px rgba(0,0,0,.2)}
+header{padding:36px;border-color:rgba(255,122,26,.45);background:linear-gradient(135deg,rgba(255,122,26,.11),transparent 45%),rgba(9,17,24,.94)}
+h1{margin:0;font-size:clamp(2rem,5vw,3.4rem);line-height:1.08}.eyebrow{margin:0 0 8px;color:var(--accent);font-weight:800;letter-spacing:.12em;text-transform:uppercase}.lead{color:var(--muted);max-width:740px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chip{border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:#d7e0e6;font-size:.88rem}
+nav{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0;padding:10px;border:1px solid var(--line);border-radius:14px;background:rgba(10,18,25,.9);position:sticky;top:8px;z-index:5}
+nav a{color:#e7edf1;text-decoration:none;padding:6px 9px;border-radius:9px}nav a:hover{background:rgba(255,122,26,.15)}
+main{display:grid;gap:14px}section{padding:24px 26px}h2{margin:0 0 10px;font-size:1.28rem}h3{margin:20px 0 7px;font-size:1rem;color:#fff0e5}p{margin:8px 0}li+li{margin-top:6px}
+.notice{border-left:4px solid var(--accent);background:rgba(255,122,26,.09)}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:13px;margin-top:12px}table{width:100%;min-width:680px;border-collapse:collapse}th,td{padding:12px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:rgba(255,122,26,.08);color:#fff2e8}tr:last-child td{border-bottom:0}
+a{color:#ffab69}.good{color:#58d68d;font-weight:750}code{background:rgba(255,255,255,.07);color:#ffd0aa;padding:.12em .35em;border-radius:.35em}
+details{padding:0}summary{cursor:pointer;padding:16px 18px;font-weight:800}.english{padding:0 20px 20px;color:#d3dde4}
+footer{text-align:center;color:var(--muted);padding:25px 5px 0;font-size:.88rem}
+@media(max-width:620px){.wrap{width:min(calc(100% - 18px),920px);padding-top:14px}header{padding:24px 20px}section{padding:21px 18px}nav{position:static}}
+</style>
+</head>
+<body>
+<!--
+YAYINLAMADAN ÖNCE:
+- Bu politika, yayımlanan sürümdeki gerçek SDK ve veri uygulamalarıyla eşleşmelidir.
+- EFDXL Studios geliştirici iletişim e-postasının Google Play mağaza sayfasında görünür olduğundan emin olun.
+- Reklam/analiz SDK'sı değişirse bu metni ve Veri Güvenliği formunu güncelleyin.
+-->
+<div class="wrap">
+<header>
+<p class="eyebrow">EFDXL Studios</p>
+<h1>Project Blackout<br>Gizlilik Politikası</h1>
+<p class="lead">Bu politika, <strong>Project Blackout</strong> mobil oyununun kullanıcı verilerini nasıl ele aldığını açıklar.</p>
+<div class="meta">
+<span class="chip">Paket: com.efdxl.projectblackout</span>
+<span class="chip">Yürürlük: 2 Ağustos 2026</span>
+<span class="chip">Son güncelleme: 2 Ağustos 2026</span>
+</div>
+</header>
+
+<nav>
+<a href="#kapsam">Kapsam</a><a href="#veriler">Veriler</a><a href="#reklam">Reklamlar</a><a href="#satinalma">Satın alma</a><a href="#saklama">Saklama</a><a href="#haklar">Haklar</a><a href="#iletisim">İletişim</a>
+</nav>
+
+<main>
+<section id="kapsam" class="notice">
+<h2>1. Kapsam ve veri sorumlusu</h2>
+<p>Bu Gizlilik Politikası, EFDXL Studios tarafından yayımlanan <strong>Project Blackout</strong> Android uygulaması için geçerlidir.</p>
+<p>Uygulama hesap oluşturmayı zorunlu tutmaz. EFDXL Studios doğrudan ad, soyad, e-posta adresi, telefon numarası, kesin konum, rehber, fotoğraf, mikrofon veya kamera verisi istemez.</p>
+</section>
+
+<section id="veriler">
+<h2>2. İşlenen veriler</h2>
+<h3>2.1. Cihazda yerel olarak tutulan oyun verileri</h3>
+<p>Oyun ilerlemesi, görev yıldızları, envanter, ekipman seviyeleri, oyun içi para, kristal bakiyesi, sığınak geliştirmeleri ve ses tercihleri cihazınızda yerel kayıt dosyasında saklanabilir.</p>
+<ul>
+<li>Bu veriler EFDXL Studios sunucusuna gönderilmez.</li>
+<li>Oyundaki <strong>Yeni Başlangıç</strong> seçeneğiyle ilerlemeyi sıfırlayabilirsiniz.</li>
+<li>Uygulamayı kaldırmak cihazda tutulan yerel verileri silebilir.</li>
+</ul>
+
+<h3>2.2. Üçüncü taraf hizmetlerin işleyebileceği teknik veriler</h3>
+<p>Google Play veya reklam hizmetleri etkin olduğunda ilgili sağlayıcılar teknik ve işlem verilerini kendi gizlilik politikalarına göre işleyebilir.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Veri türü</th><th>Amaç</th><th>İşleyen taraf</th></tr></thead>
+<tbody>
+<tr><td>IP adresi ve yaklaşık konum</td><td>Reklam sunumu, güvenlik, dolandırıcılık önleme</td><td>Google Mobile Ads / AdMob etkinse Google</td></tr>
+<tr><td>Cihaz veya uygulama tanımlayıcıları</td><td>Reklam, ölçüm, güvenlik</td><td>Google Mobile Ads / AdMob etkinse Google</td></tr>
+<tr><td>Uygulama etkileşimleri</td><td>Reklam görüntüleme, tıklama ve ödüllü video işlemleri</td><td>Google Mobile Ads / AdMob etkinse Google</td></tr>
+<tr><td>Tanılama ve performans bilgileri</td><td>Çökme, donma, açılış süresi ve hizmet kalitesi</td><td>Google Play ve kullanılan Google SDK'ları</td></tr>
+<tr><td>Satın alma ve sipariş bilgisi</td><td>Kristal paketi teslimi, ödeme doğrulaması ve iadeler</td><td>Google Play Billing / Google Payments</td></tr>
+</tbody>
+</table>
+</div>
+<p><span class="good">Önemli:</span> Reklam veya satın alma SDK'sı yayımlanan sürümde etkin değilse o hizmete ait veri işleme gerçekleşmez.</p>
+</section>
+
+<section id="reklam">
+<h2>3. Ödüllü reklamlar ve rıza</h2>
+<p>Uygulama, bazı oyun içi ödüller karşılığında isteğe bağlı ödüllü reklam sunabilir. Reklam özelliği etkin olduğunda Google Mobile Ads / AdMob; IP adresi, reklam kimliği veya uygulama seti kimliği, reklam etkileşimleri ve tanılama bilgileri gibi verileri reklam sunumu, analiz ve dolandırıcılık önleme amacıyla işleyebilir.</p>
+<p>Mevzuatın gerektirdiği bölgelerde kullanıcıya reklam ve gizlilik tercihlerini yönetebileceği bir onay ekranı gösterilebilir.</p>
+</section>
+
+<section id="satinalma">
+<h2>4. Uygulama içi satın almalar</h2>
+<p>Kristal paketleri gibi dijital ürünlerin satın alma işlemleri Google Play üzerinden gerçekleştirilebilir. EFDXL Studios tam kredi kartı veya banka kartı bilgilerinizi görmez ve saklamaz. Google Play, ödeme, sipariş doğrulama, vergi, iade ve dolandırıcılık önleme işlemleri için gerekli bilgileri kendi koşulları kapsamında işler.</p>
+</section>
+
+<section>
+<h2>5. Veri paylaşımı</h2>
+<p>EFDXL Studios kullanıcı verilerini satmaz. Veriler yalnızca hizmet sağlayıcılarla, yasal yükümlülüklere uymak için veya güvenlik ve dolandırıcılık önleme amacıyla işlenebilir.</p>
+</section>
+
+<section id="saklama">
+<h2>6. Saklama, silme ve güvenlik</h2>
+<p>Yerel oyun verileri siz sıfırlayana veya uygulamayı kaldırana kadar cihazda tutulabilir. Üçüncü taraf hizmetler tarafından işlenen verilerin saklama süreleri ilgili hizmet sağlayıcının politikasına tabidir.</p>
+<p>Makul teknik ve idari güvenlik önlemleri uygulanır; ancak hiçbir elektronik saklama veya internet iletimi mutlak güvenlik sağlayamaz.</p>
+</section>
+
+<section id="haklar">
+<h2>7. Tercihleriniz ve haklarınız</h2>
+<ul>
+<li>Yerel ilerlemeyi oyundaki <strong>Yeni Başlangıç</strong> seçeneğiyle silebilirsiniz.</li>
+<li>Uygulamayı kaldırarak cihazdaki yerel oyun verilerini kaldırabilirsiniz.</li>
+<li>Android reklam ayarlarından reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.</li>
+<li>Google hesabınızdaki gizlilik, reklam ve etkinlik ayarlarını Google hesap araçlarından yönetebilirsiniz.</li>
+<li>Geçerli mevzuat kapsamında erişim, düzeltme, silme, kısıtlama veya itiraz hakkınız bulunabilir.</li>
+</ul>
+<p>Uygulama kullanıcı hesabı oluşturmadığı için EFDXL Studios tarafında silinecek ayrı bir oyun hesabı bulunmaz.</p>
+</section>
+
+<section>
+<h2>8. Çocukların gizliliği</h2>
+<p>Project Blackout çocuklara özel olarak tasarlanmamıştır. EFDXL Studios çocuklardan bilerek doğrudan kişisel bilgi talep etmez.</p>
+</section>
+
+<section>
+<h2>9. Üçüncü taraf politikaları</h2>
+<ul>
+<li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Gizlilik Politikası</a></li>
+<li><a href="https://play.google.com/about/play-terms/" rel="noopener noreferrer">Google Play Hizmet Şartları</a></li>
+<li><a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer">Google reklam teknolojileri hakkında bilgi</a></li>
+</ul>
+</section>
+
+<section>
+<h2>10. Politika değişiklikleri</h2>
+<p>Bu politika; uygulama özellikleri, kullanılan SDK'lar veya yasal gereklilikler değiştiğinde güncellenebilir. Güncel sürüm bu sayfada yayımlanır.</p>
+</section>
+
+<section id="iletisim">
+<h2>11. İletişim</h2>
+<p>Gizlilikle ilgili sorular ve talepler için <strong>EFDXL Studios</strong> ile Google Play mağaza sayfasında gösterilen geliştirici iletişim e-posta adresi üzerinden iletişime geçebilirsiniz.</p>
+<p>Uygulama: <strong>Project Blackout</strong><br>Paket adı: <code>com.efdxl.projectblackout</code></p>
+</section>
+
+<details>
+<summary>English summary</summary>
+<div class="english" lang="en">
+<h2>Project Blackout Privacy Policy — Summary</h2>
+<p>Project Blackout does not require an account. EFDXL Studios does not directly request your name, email address, phone number, precise location, contacts, photos, microphone, or camera data.</p>
+<p>Game progress and settings may be stored locally on your device. You can delete local progress by using the in-game reset option or uninstalling the app.</p>
+<p>If enabled, Google Play Billing may process purchase data, while Google Mobile Ads / AdMob may process IP address, device or app identifiers, ad interactions, and diagnostic data for advertising, analytics, security, and fraud prevention.</p>
+<p>EFDXL Studios does not sell user data. For privacy questions, use the developer contact email shown on the app's Google Play store listing.</p>
+<p>Effective date: August 2, 2026.</p>
+</div>
+</details>
+</main>
+<footer>© 2026 EFDXL Studios — Project Blackout</footer>
+</div>
+</body>
+</html>
